@@ -42,6 +42,11 @@
 - [ ] 118000, Yelp, Cylex, Hoodspot, Justacoté
 - [ ] Demander un lien aux garages partenaires (page partenaires)
 
+## Meta Ads — décision du 30/11 : reporté au 12/01/2027
+- Raisons : source connue pour ~1 client gagné sur 3 seulement (et surtout les pros) → impossible de mesurer un test ; Google encore limité par le budget (27 % d'affichages perdus) ; Google en apprentissage depuis le 24/11.
+- [ ] Demander « Comment nous avez-vous connu ? » à chaque appel et le noter dans le récap du soir
+- Rappel programmé le 12/01/2027 à 19 h
+
 ## Google Ads — vigilance (24/11)
 - [ ] Passer en « Secondaire » : « Local actions - Website visits », « Actions locales - Autres engagements », « Actions locales – Itinéraire » — accord donné le 24/11, mais Google refuse la modification via l'API : à faire par Yahya dans Google Ads (Objectifs → Conversions → Récapitulatif)
 - [ ] Surveiller le coût par clic la 1re semaine sans plafond (alerte si > 2,50 € en moyenne)
